@@ -1,0 +1,37 @@
+{
+  "name": "timeslip-debugger",
+  "version": "1.0.0",
+  "description": "A tool that records console logs, variable snapshots, and API results for timeslip debugging",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "debugger",
+    "console",
+    "recorder",
+    "timeslip",
+    "time-travel",
+    "debugging",
+    "logging",
+    "replay"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
+
